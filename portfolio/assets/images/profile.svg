@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0B0F19" />
+    </radialGradient>
+    
+    <!-- Neon Purple Glow -->
+    <filter id="glowPurple" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <!-- Neon Cyan Glow -->
+    <filter id="glowCyan" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Gradients for styling -->
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6C63FF" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    
+    <linearGradient id="secondaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#00FFA3" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Circle Background -->
+  <circle cx="200" cy="200" r="180" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="4" />
+
+  <!-- Outer Orbit Rings -->
+  <circle cx="200" cy="200" r="160" fill="none" stroke="url(#primaryGrad)" stroke-width="1.5" stroke-dasharray="10 15" filter="url(#glowPurple)" opacity="0.6">
+    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="40s" repeatCount="indefinite"/>
+  </circle>
+  
+  <circle cx="200" cy="200" r="145" fill="none" stroke="url(#secondaryGrad)" stroke-width="1" stroke-dasharray="5 8" filter="url(#glowCyan)" opacity="0.5">
+    <animateTransform attributeName="transform" type="rotate" from="360 200 200" to="0 200 200" dur="25s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Glowing Cyber Coordinates / Coding Nodes -->
+  <g opacity="0.7">
+    <!-- Connecting Node Lines -->
+    <line x1="120" y1="120" x2="200" y2="80" stroke="#6C63FF" stroke-width="1" stroke-dasharray="2 4" />
+    <line x1="280" y1="120" x2="200" y2="80" stroke="#6C63FF" stroke-width="1" stroke-dasharray="2 4" />
+    <line x1="100" y1="200" x2="120" y2="280" stroke="#00D4FF" stroke-width="1" stroke-dasharray="2 4" />
+    <line x1="300" y1="200" x2="280" y2="280" stroke="#00D4FF" stroke-width="1" stroke-dasharray="2 4" />
+    
+    <!-- Nodes -->
+    <circle cx="120" cy="120" r="4" fill="#6C63FF" filter="url(#glowPurple)" />
+    <circle cx="200" cy="80" r="5" fill="#00D4FF" filter="url(#glowCyan)" />
+    <circle cx="280" cy="120" r="4" fill="#6C63FF" filter="url(#glowPurple)" />
+    <circle cx="100" cy="200" r="5" fill="#00D4FF" filter="url(#glowCyan)" />
+    <circle cx="300" cy="200" r="4" fill="#8B5CF6" filter="url(#glowPurple)" />
+  </g>
+
+  <!-- Headset / Cyber Glasses Coder Figure -->
+  <g transform="translate(100, 110)">
+    <!-- Base Body (Shoulders) -->
+    <path d="M20,150 C20,110 50,90 100,90 C150,90 180,110 180,150 Z" fill="url(#primaryGrad)" opacity="0.8" filter="url(#glowPurple)" />
+    <path d="M40,150 C40,120 65,105 100,105 C135,105 160,120 160,150 Z" fill="#0B0F19" />
+    
+    <!-- Neck -->
+    <rect x="90" y="80" width="20" height="25" fill="#1E293B" rx="5" />
+    
+    <!-- Head -->
+    <circle cx="100" cy="60" r="35" fill="url(#secondaryGrad)" opacity="0.9" filter="url(#glowCyan)" />
+    <!-- Inner face shadow -->
+    <circle cx="100" cy="60" r="30" fill="#0B0F19" />
+    
+    <!-- Futuristic Visor/Glasses -->
+    <path d="M72,50 L128,50 C135,50 135,65 128,65 L72,65 C65,65 65,50 72,50 Z" fill="url(#primaryGrad)" filter="url(#glowPurple)" />
+    <path d="M75,53 L125,53 C128,53 128,62 125,62 L75,62 C72,62 72,53 75,53 Z" fill="#00D4FF" filter="url(#glowCyan)" />
+    
+    <!-- Visor reflections -->
+    <line x1="82" y1="55" x2="90" y2="60" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="108" y1="55" x2="116" y2="60" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Sleek headphones -->
+    <rect x="58" y="48" width="10" height="24" rx="5" fill="url(#primaryGrad)" filter="url(#glowPurple)" />
+    <rect x="132" y="48" width="10" height="24" rx="5" fill="url(#primaryGrad)" filter="url(#glowPurple)" />
+    <path d="M63,48 C63,20 137,20 137,48" fill="none" stroke="url(#primaryGrad)" stroke-width="4" filter="url(#glowPurple)" />
+  </g>
+
+  <!-- Glowing Code Brackets overlay -->
+  <text x="50" y="240" font-family="Courier New, monospace" font-size="36" font-weight="bold" fill="#00D4FF" filter="url(#glowCyan)" opacity="0.8">&lt;</text>
+  <text x="325" y="240" font-family="Courier New, monospace" font-size="36" font-weight="bold" fill="#6C63FF" filter="url(#glowPurple)" opacity="0.8">/&gt;</text>
+</svg>

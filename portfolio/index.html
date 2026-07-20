@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuba Iqbal Shaikh | Web Developer & SY Computer Engineering Student</title>
+  <meta name="description" content="Personal portfolio of Tuba Iqbal Shaikh - SY Computer Engineering Undergraduate and Frontend Web Developer. Experience in React.js, Vite, and building interactive web projects.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Animated Background Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Custom Cursor Glow -->
+  <div class="cursor-glow" id="custom-cursor"></div>
+
+  <!-- Header & Navigation -->
+  <header class="navbar-header">
+    <div class="container navbar-container">
+      <a href="#" class="logo">
+        <span class="logo-accent">&lt;</span>Tuba<span class="logo-accent">/&gt;</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link active">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Switch -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-btn" id="menu-btn" aria-label="Toggle Menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-container">
+      <div class="hero-content fade-up-init">
+        <div class="cyber-badge"><i class="fa-solid fa-bolt"></i> Welcome to the Future</div>
+        <h1 class="hero-title-prefix">Hi, I'm</h1>
+        <h2 class="hero-name glow-text">Tuba Iqbal Shaikh</h2>
+        <h3 class="hero-subtitle">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </h3>
+        <p class="hero-description">
+          SY Computer Engineering undergraduate with a strong interest in frontend web development and modern JavaScript frameworks. Skilled in building responsive web applications using React.js and Vite.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-circle-nodes"></i> View Projects</a>
+          <a href="assets/resume.pdf" download class="btn btn-secondary"><i class="fa-solid fa-download"></i> Download Resume</a>
+        </div>
+      </div>
+      
+      <div class="hero-image-wrapper fade-up-init">
+        <div class="image-glow-ring"></div>
+        <div class="image-container">
+          <img src="assets/images/profile.svg" alt="Tuba Iqbal Shaikh Profile Avatar">
+        </div>
+        <!-- Floating Tech Icons -->
+        <div class="floating-icon icon-1"><i class="fa-brands fa-react"></i></div>
+        <div class="floating-icon icon-2"><i class="fa-brands fa-js"></i></div>
+        <div class="floating-icon icon-3"><i class="fa-brands fa-html5"></i></div>
+        <div class="floating-icon icon-4"><i class="fa-brands fa-css3-alt"></i></div>
+      </div>
+    </div>
+    
+    <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+      <div class="mouse-wheel"></div>
+    </a>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="about-section section-padding" id="about">
+    <div class="container">
+      <div class="section-header fade-up-init">
+        <span class="section-tag">01. Discovery</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-divider"></div>
+      </div>
+      
+      <div class="about-grid">
+        <!-- Card 1 -->
+        <div class="about-card fade-up-init">
+          <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3 class="card-title">Education Status</h3>
+          <p class="card-text">SY Computer Engineering undergraduate at Shree L.R. Tiwari College of Engineering with expected graduation in 2029.</p>
+          <div class="card-badge">SY Computer Eng.</div>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="about-card fade-up-init">
+          <div class="card-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+          <h3 class="card-title">Development Passion</h3>
+          <p class="card-text">Focused on component-based development, designing responsive web layouts, and building interactive software systems.</p>
+          <div class="card-badge">Web Development</div>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="about-card fade-up-init">
+          <div class="card-icon"><i class="fa-solid fa-cubes"></i></div>
+          <h3 class="card-title">Creative UI Focus</h3>
+          <p class="card-text">Experienced in styling dashboards, navigation routing, and applying smooth custom web animations.</p>
+          <div class="card-badge">React & Vite</div>
+        </div>
+        
+        <!-- Card 4 -->
+        <div class="about-card fade-up-init">
+          <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3 class="card-title">Geographic Location</h3>
+          <p class="card-text">Based in Mira Road East, Thane, Maharashtra, India. Open to local collaborations and global remote web projects.</p>
+          <div class="card-badge">Thane, Maharashtra</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills-section section-padding" id="skills">
+    <div class="container">
+      <div class="section-header fade-up-init">
+        <span class="section-tag">02. Capabilities</span>
+        <h2 class="section-title">Technical Expertise</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Skills Grid (Structured by Resume Areas) -->
+      <div class="skills-grid">
+        <!-- Programming: C++ -->
+        <div class="skill-card fade-up-init" data-skill="90">
+          <div class="skill-icon-wrap"><i class="fa-solid fa-code"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">C++ Programming</span>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill primary-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programming: Java -->
+        <div class="skill-card fade-up-init" data-skill="75">
+          <div class="skill-icon-wrap"><i class="fa-brands fa-java"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">Java OOP</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill accent-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend: React.js -->
+        <div class="skill-card fade-up-init" data-skill="85">
+          <div class="skill-icon-wrap"><i class="fa-brands fa-react"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">React.js & Vite</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill secondary-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frontend: JavaScript -->
+        <div class="skill-card fade-up-init" data-skill="70">
+          <div class="skill-icon-wrap"><i class="fa-brands fa-js"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">JavaScript ES6+</span>
+              <span class="skill-percentage">70%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill primary-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HTML/CSS -->
+        <div class="skill-card fade-up-init" data-skill="95">
+          <div class="skill-icon-wrap"><i class="fa-brands fa-html5"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">HTML5 & CSS3 Layouts</span>
+              <span class="skill-percentage">95%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill secondary-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools: Git & GitHub -->
+        <div class="skill-card fade-up-init" data-skill="75">
+          <div class="skill-icon-wrap"><i class="fa-brands fa-github"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">Git & GitHub versioning</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill accent-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programming: Python -->
+        <div class="skill-card fade-up-init" data-skill="65">
+          <div class="skill-icon-wrap"><i class="fa-brands fa-python"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">Python scripting</span>
+              <span class="skill-percentage">65%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill primary-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Programming: C -->
+        <div class="skill-card fade-up-init" data-skill="80">
+          <div class="skill-icon-wrap"><i class="fa-solid fa-cube"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-wrap">
+              <span class="skill-name">C Programming</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill secondary-fill" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resume Concept Badges & Soft Skills -->
+      <div class="skills-concepts-container fade-up-init" style="margin-top: 40px; text-align: center;">
+        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 20px; color: var(--text-color);">Core Concepts & Frameworks</h3>
+        <div class="project-tech-stack" style="justify-content: center; max-width: 800px; margin: 0 auto 30px;">
+          <span>React Router DOM</span>
+          <span>Framer Motion</span>
+          <span>Lucide React</span>
+          <span>Vercel Deployments</span>
+          <span>Responsive Web Design</span>
+          <span>Component-Based Development</span>
+          <span>Version Control</span>
+        </div>
+        
+        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 20px; color: var(--text-color);">Soft Skills</h3>
+        <div class="project-tech-stack" style="justify-content: center; max-width: 800px; margin: 0 auto;">
+          <span style="color: var(--secondary-color); border-color: var(--secondary-color);">Problem Solving</span>
+          <span style="color: var(--secondary-color); border-color: var(--secondary-color);">Teamwork</span>
+          <span style="color: var(--secondary-color); border-color: var(--secondary-color);">Communication</span>
+          <span style="color: var(--secondary-color); border-color: var(--secondary-color);">Adaptability</span>
+          <span style="color: var(--secondary-color); border-color: var(--secondary-color);">Time Management</span>
+          <span style="color: var(--secondary-color); border-color: var(--secondary-color);">Quick Learner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section class="projects-section section-padding" id="projects">
+    <div class="container">
+      <div class="section-header fade-up-init">
+        <span class="section-tag">03. Portfolios</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="projects-grid" style="grid-template-columns: 1fr;">
+        <!-- Project 1: ParkSense -->
+        <div class="project-card fade-up-init" style="max-width: 900px; margin: 0 auto;">
+          <div class="project-card-image-glow" style="background: radial-gradient(circle at 10% 20%, rgba(0, 212, 255, 0.2) 0%, transparent 60%);"></div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span class="project-tag">Frontend & System Management Application</span>
+              <div class="project-stars"><i class="fa-solid fa-star"></i> Mega Featured</div>
+            </div>
+            <h3 class="project-title" style="font-size: 26px;">ParkSense – Smart Parking Management System</h3>
+            
+            <p class="project-description" style="font-size: 15px; margin-bottom: 20px;">
+              Developed a responsive parking management application using React.js and Vite. Designed an interactive dashboard for visualizing parking slot availability, status management, occupancy data, and reservations.
+            </p>
+            
+            <ul style="margin-left: 20px; list-style-type: square; color: var(--text-secondary); font-size: 14px; margin-bottom: 24px; display: flex; flex-direction: column; gap: 8px;">
+              <li>Implemented parking slot status management through a software-based simulation.</li>
+              <li>Built multiple sections, including a dashboard, parking visualization, vehicle history, owner portal, and alert management.</li>
+              <li>Used React Router DOM for seamless navigation between different sections of the application.</li>
+              <li>Enhanced the user experience with smooth animations using Framer Motion and modern icons using Lucide React.</li>
+              <li>Managed the project repository using Git and GitHub and deployed the live app on Vercel.</li>
+            </ul>
+
+            <div class="project-tech-stack" style="margin-bottom: 30px;">
+              <span>React.js</span>
+              <span>Vite</span>
+              <span>React Router DOM</span>
+              <span>Framer Motion</span>
+              <span>Lucide React</span>
+              <span>CSS3</span>
+              <span>Git & GitHub</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/shaikhtubaiqbal06-pixel/ParkSense" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="GitHub Repository">
+                <i class="fa-brands fa-github"></i> GitHub Code
+              </a>
+              <a href="https://idea-sigma-eight.vercel.app" target="_blank" rel="noopener noreferrer" class="project-btn demo-btn" aria-label="Live Demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education-section section-padding" id="education">
+    <div class="container">
+      <div class="section-header fade-up-init">
+        <span class="section-tag">04. Timeline</span>
+        <h2 class="section-title">Education</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="timeline-container">
+        <!-- Timeline Item 1: B.E. SY Computer Eng. -->
+        <div class="timeline-item fade-up-init">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Expected Graduation: 2029</div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">Bachelor of Engineering (SY Computer Engineering)</h3>
+            <h4 class="timeline-subtitle">Shree L.R. Tiwari College of Engineering, Thane</h4>
+            <p class="timeline-details">
+              Undergraduate program focusing on fundamental engineering concepts, algorithm analysis, object-oriented systems, and software engineering processes.
+            </p>
+            <div class="card-badge" style="margin-top: 15px;">Entrance Exam: MHT CET (%ile) 88.55</div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2: HSC -->
+        <div class="timeline-item fade-up-init">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Year: 2024 - 2025</div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+            <h4 class="timeline-subtitle">Maharashtra State Board</h4>
+            <p class="timeline-details">
+              Completed Higher Secondary education with specialization in Science curriculum.
+            </p>
+            <div class="card-badge" style="margin-top: 15px; background: rgba(139, 92, 246, 0.08); border-color: rgba(139, 92, 246, 0.15); color: var(--accent-color);">Percentage: 80.33%</div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3: SSC -->
+        <div class="timeline-item fade-up-init">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Year: 2022 - 2023</div>
+          <div class="timeline-content">
+            <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+            <h4 class="timeline-subtitle">Maharashtra State Board</h4>
+            <p class="timeline-details">
+              Completed foundational Secondary School education with distinctions.
+            </p>
+            <div class="card-badge" style="margin-top: 15px; background: rgba(0, 212, 255, 0.08); border-color: rgba(0, 212, 255, 0.15); color: var(--secondary-color);">Percentage: 92.40%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="certifications-section section-padding" id="certifications">
+    <div class="container">
+      <div class="section-header fade-up-init">
+        <span class="section-tag">05. Credentials</span>
+        <h2 class="section-title">Certifications & Participation</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="certifications-grid">
+        <!-- Cert 1 -->
+        <div class="cert-card fade-up-init">
+          <div class="cert-glow"></div>
+          <div class="cert-badge-icon"><i class="fa-solid fa-trophy"></i></div>
+          <h3 class="cert-title">JARVIS 2.0 Build-A-Thon</h3>
+          <p class="cert-issuer">Shree L. R. Tiwari College of Engineering</p>
+          <p class="cert-date">April 2026</p>
+          <p class="cert-details" style="font-size: 14px; color: var(--text-secondary); margin-top: 8px;">
+            Participated in a 36-hour hybrid hackathon focused on designing and developing innovative software solutions. Gained practical experience in teamwork, quick problem-solving, and rapid software prototyping.
+          </p>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="cert-card fade-up-init">
+          <div class="cert-glow" style="background: radial-gradient(800px circle at var(--x, 0px) var(--y, 0px), rgba(0, 212, 255, 0.15), transparent 40%);"></div>
+          <div class="cert-badge-icon"><i class="fa-solid fa-award"></i></div>
+          <h3 class="cert-title">CodeAlpha Internship</h3>
+          <p class="cert-issuer">CodeAlpha Development Programs</p>
+          <p class="cert-date">Ongoing</p>
+          <p class="cert-details" style="font-size: 14px; color: var(--text-secondary); margin-top: 8px;">
+            Working as a Frontend Development Intern, executing responsive coding, web design layouts, and practicing clean code deployments.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section class="achievements-section section-padding" id="achievements">
+    <div class="container">
+      <div class="section-header fade-up-init">
+        <span class="section-tag">06. Milestones</span>
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="achievements-list">
+        <!-- Item 1 -->
+        <div class="achievement-item fade-up-init">
+          <div class="achievement-icon"><i class="fa-solid fa-medal"></i></div>
+          <div class="achievement-info">
+            <h3 class="achievement-title">Participated in JARVIS 2.0 Hackathon</h3>
+            <p class="achievement-text">Successfully designed and built prototypes during a intensive 36-hour hybrid sprint with a development team.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="achievement-item fade-up-init">
+          <div class="achievement-icon"><i class="fa-solid fa-square-poll-horizontal"></i></div>
+          <div class="achievement-info">
+            <h3 class="achievement-title">Developed & Deployed ParkSense</h3>
+            <p class="achievement-text">Built a responsive, multi-page Smart Parking simulator leveraging React, Vite, Framer Motion, and React Router DOM.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="achievement-item fade-up-init">
+          <div class="achievement-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="achievement-info">
+            <h3 class="achievement-title">Frontend Development Intern at CodeAlpha</h3>
+            <p class="achievement-text">Actively building interface challenges, custom layouts, and enhancing modern user experiences (ongoing).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container">
+      <div class="section-header fade-up-init">
+        <span class="section-tag">07. Connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Information Info Cards -->
+        <div class="contact-info-wrap">
+          <!-- Info Card 1 -->
+          <div class="info-card fade-up-init">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="info-details">
+              <h4>Email</h4>
+              <a href="mailto:shaikhtubaiqbal06@gmail.com">shaikhtubaiqbal06@gmail.com</a>
+            </div>
+          </div>
+
+          <!-- Info Card 2 -->
+          <div class="info-card fade-up-init">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="info-details">
+              <h4>Phone</h4>
+              <a href="tel:+918655215752">+91 86552 15752</a>
+            </div>
+          </div>
+
+          <!-- Info Card 3 -->
+          <div class="info-card fade-up-init">
+            <div class="info-icon"><i class="fa-brands fa-github"></i></div>
+            <div class="info-details">
+              <h4>GitHub</h4>
+              <a href="https://github.com/shaikhtubaiqbal06-pixel" target="_blank" rel="noopener noreferrer">shaikhtubaiqbal06-pixel</a>
+            </div>
+          </div>
+
+          <!-- Info Card 4 -->
+          <div class="info-card fade-up-init">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="info-details">
+              <h4>Location</h4>
+              <p>Mira Road East, Thane, Maharashtra</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Glassmorphism Contact Form -->
+        <div class="contact-form-wrap fade-up-init">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" required placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" required placeholder="Enter your email">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" required placeholder="Type your message here..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+          <div class="form-status" id="form-status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Back To Top Button -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-socials">
+        <a href="https://github.com/shaikhtubaiqbal06-pixel" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i></a>
+        <a href="https://idea-sigma-eight.vercel.app" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i></a>
+        <a href="mailto:shaikhtubaiqbal06@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p class="footer-text">Designed & Developed by <span class="footer-name">Tuba Iqbal Shaikh</span></p>
+      <p class="footer-copyright">&copy; 2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
