@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // TYPEWRITER ANIMATION
   // ==========================================================================
   const typedTextSpan = document.getElementById('typed-text');
-  const textArray = ["Web Developer", "Frontend Developer", "Computer Engineering Student", "Modern UI Architect"];
+  const textArray = ["Web Developer", "Frontend Developer", "AI Enthusiast", "SY Computer Engineering Undergraduate"];
   const typingSpeed = 100;
   const erasingSpeed = 50;
   const newTextDelay = 2000; // Delay between text cycles
